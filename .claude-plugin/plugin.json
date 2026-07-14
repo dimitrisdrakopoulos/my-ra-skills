@@ -1,0 +1,9 @@
+{
+  "name": "my-ra-skills",
+  "description": "Research-assistant skills: dataset discovery, data fetching, chart building, and local error reporting.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Dimitris Drakopoulos",
+    "url": "https://github.com/dimitrisdrakopoulos"
+  }
+}

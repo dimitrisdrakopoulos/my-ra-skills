@@ -1,0 +1,14 @@
+{
+  "name": "my-ra-skills-marketplace",
+  "owner": {
+    "name": "Dimitris Drakopoulos",
+    "url": "https://github.com/dimitrisdrakopoulos"
+  },
+  "plugins": [
+    {
+      "name": "my-ra-skills",
+      "source": "./",
+      "description": "Research-assistant skills for dataset discovery, data fetching, chart building, and local error reporting."
+    }
+  ]
+}
